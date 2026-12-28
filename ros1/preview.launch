@@ -1,0 +1,4 @@
+<launch>
+  <arg name="config"/>
+  <node pkg="rviz" type="rviz" name="planner_replay_view" args="-d $(arg config)" required="true"/>
+</launch>

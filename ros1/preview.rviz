@@ -1,0 +1,44 @@
+Panels:
+  - Class: rviz/Displays
+    Name: Displays
+Visualization Manager:
+  Class: ""
+  Enabled: true
+  Displays:
+    - Class: rviz/Grid
+      Name: Ground
+      Enabled: true
+      Value: true
+      Alpha: 0.45
+      Color: 59; 80; 110
+      Cell Size: 1
+      Plane Cell Count: 30
+      Reference Frame: <Fixed Frame>
+    - Class: rviz/MarkerArray
+      Name: Offline planner replay
+      Marker Topic: /planner_replay/markers
+      Enabled: true
+      Queue Size: 4
+      Value: true
+  Global Options:
+    Fixed Frame: world
+    Background Color: 11; 20; 36
+    Frame Rate: 24
+  Tools:
+    - Class: rviz/Interact
+    - Class: rviz/MoveCamera
+  Views:
+    Current:
+      Class: rviz/Orbit
+      Name: Overview
+      Distance: 34
+      Focal Point:
+        X: -2
+        Y: 0
+        Z: 1.5
+      Pitch: 1.16
+      Yaw: 4.712389
+      Target Frame: <Fixed Frame>
+Window Geometry:
+  Width: 1240
+  Height: 760
