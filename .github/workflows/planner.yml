@@ -1,0 +1,24 @@
+name: Planner regression
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  replay:
+    runs-on: ubuntu-22.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Install Eigen
+        run: sudo apt-get update && sudo apt-get install -y libeigen3-dev
+      - name: Build standalone planner
+        run: |
+          cmake -S . -B build -DCMAKE_BUILD_TYPE=Release
+          cmake --build build --parallel 2
+      - name: Check planning, constraints and fallback
+        run: ctest --test-dir build --output-on-failure
+      - name: Verify demonstration
+        run: |
+          ./build/planner_trace slalom kino > build/trace.json
+          python3 tools/check_trace.py build/trace.json
