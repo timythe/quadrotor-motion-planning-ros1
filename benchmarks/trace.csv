@@ -1,0 +1,13 @@
+scene,mode,state,sim_s,plans,backups,expanded,inflated_samples
+slalom,rolling,REACHED,26.04,40,1,0,0
+slalom,kino,REACHED,27.36,36,3,192,0
+7,rolling,REACHED,18.92,35,0,0,0
+7,kino,REACHED,17.4,31,0,107,0
+17,rolling,REACHED,21.24,37,0,0,0
+17,kino,REACHED,19.98,35,0,203,0
+27,rolling,HOLD,17.3,31,1,0,0
+27,kino,HOLD,16.8,30,1,113,0
+empty,rolling,REACHED,12.86,22,0,0,0
+empty,kino,REACHED,12.86,22,0,68,0
+failure,rolling,REACHED,15.36,22,1,0,0
+failure,kino,REACHED,15.36,22,1,66,0
